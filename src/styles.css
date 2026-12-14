@@ -268,6 +268,7 @@ p, h1, h2, h3, blockquote { margin-top: 0; }
 .footer__bottom { display: flex; flex-direction: column; align-items: center; gap: 15px; padding-top: 22px; color: rgba(255,255,255,.34); border-top: 1px solid rgba(255,255,255,.11); font-size: .67rem; text-align: center; }
 .footer__bottom p { margin: 0; }
 .footer__legal { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.footer__credit { color: rgba(255,255,255,.67); }
 .footer__credit a { color: var(--accent-light); font-weight: 650; transition: color .25s var(--ease), opacity .25s var(--ease); }
 .footer__credit a:hover { color: var(--white); }
 
@@ -443,6 +444,10 @@ body.lightbox-open .whatsapp-float { opacity: 0; visibility: hidden; pointer-eve
   .gallery-item--1 { grid-column: span 2; }
   .gallery-item__caption b { font-size: 1.15rem; }
   .gallery-item__caption small { display: none; }
+}
+
+@media (max-width: 480px) {
+  .footer__credit { padding-bottom: 56px; }
 }
 
 @media (max-width: 390px) {

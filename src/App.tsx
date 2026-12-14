@@ -585,7 +585,7 @@ function Footer({ subpage = false }: { subpage?: boolean }) {
         </div>
         <p className="footer__credit">
           Desenvolvido por{' '}
-          <a href="https://www.moralessolucoes.com.br/tecnologia/" target="_blank" rel="noopener noreferrer">Morales Soluções</a>
+          <a href="https://www.nvcore.com.br" target="_blank" rel="noopener noreferrer">NV Core</a>
         </p>
       </div>
     </footer>
